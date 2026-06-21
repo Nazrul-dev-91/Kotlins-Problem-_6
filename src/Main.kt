@@ -1,0 +1,1 @@
+class Mobile(val brand: String, val price: Double) {    fun display() {        println("Brand: $brand | Price: $$price")    }}fun main() {    val mobile1 = Mobile("Samsung", 25000.0)    val mobile2 = Mobile("Apple", 95000.0)    val mobile3 = Mobile("Xiaomi", 15000.0)    mobile1.display()    mobile2.display()    mobile3.display()}
